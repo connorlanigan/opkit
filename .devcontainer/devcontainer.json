@@ -1,0 +1,5 @@
+{
+  "name": "Node.js",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "postStartCommand": "git config --global --add safe.directory \"${containerWorkspaceFolder}\""
+}

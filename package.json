@@ -1,0 +1,63 @@
+{
+  "name": "@connorlanigan/opkit",
+  "version": "1.0.0",
+  "description": "A small framework for creating operation-based HTTP servers easily.",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/connorlanigan/opkit#readme",
+  "bugs": {
+    "url": "https://github.com/connorlanigan/opkit#issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/connorlanigan/opkit.git"
+  },
+  "author": "Connor Lanigan <dev@connorlanigan.com>",
+  "files": [
+    "dist"
+  ],
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./test": "./dist/testing.js",
+    "./package.json": "./package.json"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prebuild": "rm -rf dist",
+    "dev": "node --watch example-app/index.ts",
+    "lint": "eslint src tests",
+    "test": "node --test",
+    "test:watch": "node --test --watch",
+    "example-app:dev": "wrangler -c ./example-app/wrangler.jsonc dev",
+    "example-app:deploy": "wrangler -c ./example-app/wrangler.jsonc deploy --minify"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.2",
+    "@hono/node-server": "1.19.7",
+    "@types/node": "25.0.3",
+    "eslint": "^9.39.2",
+    "hono": "4.11.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.50.0",
+    "wrangler": "^4.56.0",
+    "zod": "4.2.1"
+  },
+  "peerDependencies": {
+    "hono": "4"
+  },
+  "dependencies": {
+    "@fosfad/openapi-typescript-definitions": "0.0.28",
+    "@scalar/hono-api-reference": "0.9.30",
+    "@standard-community/standard-json": "0.3.5",
+    "@standard-schema/spec": "1.1.0",
+    "es-toolkit": "1.43.0",
+    "kleur": "4.1.5",
+    "nanoid": "5.1.6"
+  }
+}

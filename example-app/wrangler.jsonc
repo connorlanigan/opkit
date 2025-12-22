@@ -1,0 +1,6 @@
+{
+  "$schema": "../node_modules/wrangler/config-schema.json",
+  "name": "example-app",
+  "main": "app.ts",
+  "compatibility_date": "2025-12-04"
+}
