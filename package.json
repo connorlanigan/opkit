@@ -56,7 +56,7 @@
     "@scalar/hono-api-reference": "0.9.30",
     "@standard-community/standard-json": "0.3.5",
     "@standard-schema/spec": "1.1.0",
-    "es-toolkit": "1.43.0",
+    "es-toolkit": "1.53.1",
     "kleur": "4.1.5",
     "nanoid": "5.1.6"
   }
